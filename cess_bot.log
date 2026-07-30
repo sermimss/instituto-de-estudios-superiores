@@ -1,0 +1,97 @@
+2026-07-21 19:08:48,004 [INFO] ¡Servidor de producción Waitress encendido en el puerto 5000!
+2026-07-21 19:08:48,009 [INFO] Serving on http://0.0.0.0:5000
+2026-07-21 19:09:45,233 [INFO] ¡Servidor de producción Waitress encendido en el puerto 5000!
+2026-07-21 19:09:45,236 [INFO] Serving on http://0.0.0.0:5000
+2026-07-21 19:21:59,177 [INFO] 📩 Test User (5212345678901) dijo: Hola prueba
+2026-07-21 19:21:59,178 [INFO] 📄 Hoja de contexto (re)cargada desde contextoies.md
+2026-07-21 19:21:59,182 [INFO] 🤖 Chatbot respondió a 5212345678901: Hola, prueba de bot.
+2026-07-21 21:27:44,036 [INFO] 📩 Manuel Serna (5216143951638) dijo: Hello! I am interested in learning more about your business.
+2026-07-21 21:27:44,039 [INFO] 📄 Hoja de contexto (re)cargada desde contextoies.md
+2026-07-21 21:27:46,585 [INFO] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 401 Unauthorized"
+2026-07-21 21:27:46,591 [ERROR] ❌ Error llamando a OpenAI para 5216143951638: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lA8A. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+Traceback (most recent call last):
+  File "C:\Users\m\Desktop\bot claude\appies.py", line 411, in procesar_mensaje_individual
+    response = client.responses.create(
+        model="gpt-4o-mini",
+    ...<5 lines>...
+        tools=tools_traspaso,
+    )
+  File "C:\Users\m\AppData\Local\Programs\Python\Python313\Lib\site-packages\openai\resources\responses\responses.py", line 1003, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/responses",
+        ^^^^^^^^^^^^^
+    ...<47 lines>...
+        stream_cls=Stream[ResponseStreamEvent],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\m\AppData\Local\Programs\Python\Python313\Lib\site-packages\openai\_base_client.py", line 1332, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\m\AppData\Local\Programs\Python\Python313\Lib\site-packages\openai\_base_client.py", line 1105, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lA8A. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-07-21 21:30:07,640 [INFO] ¡Servidor de producción Waitress encendido en el puerto 5000!
+2026-07-21 21:30:07,647 [INFO] Serving on http://0.0.0.0:5000
+2026-07-21 21:30:18,036 [INFO] 📩 Manuel Serna (5216143951638) dijo: Hola
+2026-07-21 21:30:18,749 [INFO] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 401 Unauthorized"
+2026-07-21 21:30:18,751 [ERROR] ❌ Error llamando a OpenAI para 5216143951638: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lA8A. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+Traceback (most recent call last):
+  File "C:\Users\m\Desktop\bot claude\appies.py", line 411, in procesar_mensaje_individual
+    response = client.responses.create(
+        model="gpt-4o-mini",
+    ...<5 lines>...
+        tools=tools_traspaso,
+    )
+  File "C:\Users\m\AppData\Local\Programs\Python\Python313\Lib\site-packages\openai\resources\responses\responses.py", line 1003, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/responses",
+        ^^^^^^^^^^^^^
+    ...<47 lines>...
+        stream_cls=Stream[ResponseStreamEvent],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\m\AppData\Local\Programs\Python\Python313\Lib\site-packages\openai\_base_client.py", line 1332, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\m\AppData\Local\Programs\Python\Python313\Lib\site-packages\openai\_base_client.py", line 1105, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lA8A. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-07-21 21:51:53,626 [INFO] ¡Servidor de producción Waitress encendido en el puerto 5000!
+2026-07-21 21:51:53,634 [INFO] Serving on http://0.0.0.0:5000
+2026-07-21 21:52:03,247 [INFO] 📩 Manuel Serna (5216143951638) dijo: Hola
+2026-07-21 21:52:03,248 [INFO] 📄 Hoja de contexto (re)cargada desde contextoies.md
+2026-07-21 21:52:07,108 [INFO] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-07-21 21:52:08,983 [INFO] 🤖 Chatbot respondió a 5216143951638: ¡Hola! ¿En qué puedo ayudarte hoy? Si tienes preguntas sobre nuestros programas o inscripciones, estaré encantado de ayudarte.
+2026-07-21 21:57:03,491 [INFO] 📩 Manuel Serna (5216143951638) dijo: Hola quiero información
+2026-07-21 21:57:28,986 [INFO] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-07-21 21:57:30,217 [INFO] 🤖 Chatbot respondió a 5216143951638: Claro, ¿sobre qué programa te gustaría obtener información? Aquí están nuestras opciones:
+
+1. **Licenciatura en Psicopedagogía Infantil**
+2. **Nivelatorio Lic. en Enfermería**
+3. **Auxiliar de Enfermería**
+4. **Asistente Educativo**
+5. **Bachillerato en 1 examen**
+
+Dime cuál te interesa y te proporcionaré los detalles.
+2026-07-21 21:58:19,472 [INFO] 📩 Manuel Serna (5216143951638) dijo: 2
+2026-07-21 21:58:21,724 [INFO] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-07-21 21:58:23,159 [INFO] 🤖 Chatbot respondió a 5216143951638: La inscripción para el **Nivelatorio Lic. en Enfermería** es de **$2,000** y la mensualidad es de **$3,500** (con opción de beca del 20%). 
+
+Este programa está dirigido a personas con experiencia o formación previa en enfermería. Si necesitas más información o tienes alguna pregunta específica, ¡hazmelo saber!
+2026-07-21 21:58:55,212 [INFO] 📩 Manuel Serna (5216143951638) dijo: Documentación
+2026-07-21 21:58:57,563 [INFO] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-07-21 21:58:59,205 [INFO] 🤖 Chatbot respondió a 5216143951638: Para inscribirte en el **Nivelatorio Lic. en Enfermería**, necesitas presentar la siguiente documentación:
+
+1. Certificado de bachillerato o preparatoria ORIGINAL.
+2. Haber egresado de la preparatoria hace más de 5 años.
+3. Comprobante/constancia de estudios o certificación previa en enfermería (como auxiliar de enfermería, técnico en enfermería o paramédico).
+4. Experiencia laboral en el área de mínimo 1 año.
+
+Si tienes más preguntas o necesitas más información, ¡estaré aquí para ayudarte!
+2026-07-21 21:59:31,666 [INFO] 📩 Manuel Serna (5216143951638) dijo: Si me interesa quiero inscribirme
+2026-07-21 21:59:34,223 [INFO] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-07-21 21:59:37,094 [INFO] 🤖 Chatbot respondió a 5216143951638: ¡Perfecto! Para continuar con tu inscripción, comunícate al número 6144150015 con el mensaje "estoy listo para la inscripcion" o haz clic en el siguiente enlace: https://wa.me/526144150015?text=estoy%20listo%20para%20la%20inscripcion 🙂
